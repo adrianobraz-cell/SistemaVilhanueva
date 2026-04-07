@@ -4,12 +4,15 @@
  */
 package view;
 
+import javax.swing.JOptionPane;
+
 /**
  *
  * @author u1845853
  */
 public class JDlgMpvUsuarios extends javax.swing.JDialog {
 
+    
     /**
      * Creates new form JDlgMpvUsuarios
      */
@@ -18,6 +21,7 @@ public class JDlgMpvUsuarios extends javax.swing.JDialog {
         initComponents();
         setTitle("Cadastro de Usuários.");
         setLocationRelativeTo(null);
+        
         jTxtCodigo.setEnabled(false);
         jTxtNome.setEnabled(false);
         jTxtApelido.setEnabled(false);
@@ -314,10 +318,13 @@ public class JDlgMpvUsuarios extends javax.swing.JDialog {
         }
     
     private void jBtnExcluirActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnExcluirActionPerformed
+        JOptionPane.showConfirmDialog(null, "Continua exclusão do usuário?",
+        "selecione a opção", JOptionPane.YES_NO_OPTION);
         // TODO add your handling code here:
     }//GEN-LAST:event_jBtnExcluirActionPerformed
 
     private void jBtnPesquisarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnPesquisarActionPerformed
+JOptionPane.showConfirmDialog(null, "entre com o codigo do usuario");
         // TODO add your handling code here:
     }//GEN-LAST:event_jBtnPesquisarActionPerformed
 
